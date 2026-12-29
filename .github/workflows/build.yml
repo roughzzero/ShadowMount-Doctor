@@ -1,0 +1,39 @@
+name: Build ShadowMount Doctor
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Get my files
+        uses: actions/checkout@v4
+
+      - name: Get the starter template
+        run: git clone --depth 1 https://github.com/MiladRTX/ps5-homebrew-starter.git starter
+
+      - name: Install tools and SDK
+        run: starter/tools/setup.sh
+
+      - name: Add my app and build
+        run: |
+          cd starter
+          python3 tools/new-app.py "ShadowMount Doctor" PPSA24871
+          cp ../main.cpp app/src/main.cpp
+          cp ../service.c payload/service/service.c
+          cp ../icon0.png app/sce_sys/icon0.png
+          app/build.sh
+
+      - name: Save the app
+        uses: actions/upload-artifact@v4
+        with:
+          name: PPSA24871
+          path: |
+            starter/build/app/
+            !starter/build/app/*.zip
+          if-no-files-found: error
