@@ -7,6 +7,9 @@
 ![Design preview](preview.webp)
 *Design preview with example results, not a console screenshot.*
 
+## ⬇️ Download
+**Get the latest beta from the [Releases tab](https://github.com/roughzzero/ShadowMount-Doctor/releases).** Open the newest release and download `PPSA24871.ffpfsc` under **Assets**.
+
 ## What it checks
 - Missing `eboot.bin` or `sce_sys/param.json`
 - `eboot.bin` not executable
@@ -30,7 +33,7 @@ It can set the execute permission, or move a too-deep folder up one level. It as
 
 ## Install
 You need a jailbroken PS5 with **ShadowMount+** and an **ELF loader on port 9021**.
-1. FTP the `PPSA24871.ffpfsc` to `/data/homebrew/`.
+1. Download `PPSA24871.ffpfsc` from [Releases](https://github.com/roughzzero/ShadowMount-Doctor/releases), then FTP it to `/data/homebrew/`.
 2. Open **ShadowMount Doctor** from the home screen.
 
 ## Beta warning
