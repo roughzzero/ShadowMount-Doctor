@@ -30,7 +30,7 @@ It can set the execute permission, or move a too-deep folder up one level. It as
 
 ## Install
 You need a jailbroken PS5 with **ShadowMount+** and an **ELF loader on port 9021**.
-1. FTP the `PPSA24871` folder (or `PPSA24871.ffpfsc`) to `/data/homebrew/`. Use one, not both.
+1. FTP the `PPSA24871.ffpfsc` to `/data/homebrew/`.
 2. Open **ShadowMount Doctor** from the home screen.
 
 ## Beta warning
